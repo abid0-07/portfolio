@@ -10,7 +10,7 @@ const HackerBtn = ({ label }: { label: string }) => {
   const randomChars = (length: number) => {
     return Array.from(
       { length },
-      () => charset[Math.floor(Math.random() * charset.length)]
+      () => charset[Math.floor(Math.random() * charset.length)],
     ).join("");
   };
 
@@ -28,10 +28,10 @@ const HackerBtn = ({ label }: { label: string }) => {
       // You can replace this with the actual path to your CV file
       // For now, we'll create a placeholder functionality
       // const cvUrl = "/resume.pdf"; // Add your CV file to the public folder
-      const cvUrl = "/";
+      const cvUrl = "/Abdullah Al Abid.pdf";
       const link = document.createElement("a");
       link.href = cvUrl;
-      link.download = "CV-Portfolio.pdf";
+      link.download = "Abdullah Al Abid.pdf";
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);

@@ -18,7 +18,7 @@ const page = () => {
       <div className="flex flex-col gap-5">
         <Heading>
           {portfolioConfig.title}
-          <br className="max-sm:hidden" /> Based In{" "}
+          <br className="max-sm:hidden" /> Nationality{" "}
           {portfolioConfig.about.personalInfo.nationality}.
         </Heading>
 

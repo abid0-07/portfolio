@@ -1,8 +1,9 @@
 export const portfolioConfig = {
   // Basic Information
   name: "Abdullah Al Abid",
-  title: "Software Engineer",
-  description: "I am a Passionate Software Developer",
+  title: "Information Security Engineer",
+  description:
+    "Information Security Engineer focused on application and infrastructure security",
   location: "Dhaka, Bangladesh",
 
   // Contact Information
@@ -59,13 +60,14 @@ export const portfolioConfig = {
 
   // About Information
   about: {
-    bio: "I’m Abdullah Al Abid, an Information Security Executive with a strong technical background in web development, software engineering, and data-driven solutions. Currently, I work as part of a team of security professionals to address and mitigate cybersecurity challenges in Mobile Financial Services (MFS). My technical expertise includes JavaScript, TypeScript, and modern web technologies, with a focus on building clean, scalable, and efficient applications. I also have hands-on experience with Java, Python, and C#, which I’ve used for developing robust software solutions and exploring machine learning applications. I am comfortable working with databases such as MongoDB, SQL, and Prisma, enabling me to design reliable and high-performance data systems. Beyond development, I have a strong interest in data analysis and analytics. I’ve applied statistical and analytical techniques to extract meaningful insights from data and enjoy creating impactful visual narratives using tools like Google Looker Studio and IBM Cognos Analytics. Additionally, I have worked on machine learning projects including protein prediction and heart disease prediction. Currently, I am deepening my expertise in cybersecurity, with a particular focus on application security, information security practices, and protecting digital financial platforms. Driven by curiosity and a continuous learning mindset, I am always eager to explore emerging technologies, solve real-world problems, and create meaningful impact through secure and innovative solutions.",
+    bio: "I'm Abdullah Al Abid, an Information Security Engineer at Nagad Limited with hands-on experience in vulnerability management, web and mobile application security, security monitoring, and governance, risk and compliance. I combine a software engineering background with offensive and defensive security skills to build, harden and test resilient systems. Outside work, I build detection and adversary-emulation labs with Wazuh, Suricata, Splunk and the ELK stack, and I'm pursuing a Professional M.Sc. in Information & Cybersecurity at Dhaka University.",
     hobbies: [
       "Coding",
-      "Playing Games",
+      "Playing Video Games",
       "Watching Anime",
       "Reading Tech Blogs",
       "Reading Books",
+      "Learning New Tech",
     ],
     personalInfo: {
       language: "English, Bengali",
@@ -77,173 +79,146 @@ export const portfolioConfig = {
   // Skills and Roles
   skills: {
     roles: [
-      "Full-Stack Developer",
-      "ML Engineer",
-      "Student Researcher",
-      "Cybersecurity Enthusiast",
-      "VR/AR Enthusiast",
-      "Contributor",
+      "Application Security",
+      "Vulnerability Management",
+      "Detection Engineering",
+      "Threat Hunter",
+      "Offensive Security Enthusiast",
+      "GRC Practitioner",
+    ],
+
+    securityTools: [
+      { name: "Appknox" },
+      { name: "MobSF" },
+      { name: "Nessus" },
+      { name: "Acunetix" },
+      { name: "Burp Suite" },
+      { name: "Kali Linux" },
+      { name: "Metasploit" },
+      { name: "Wireshark" },
+      { name: "Nmap" },
+      { name: "Splunk" },
+      { name: "Wazuh" },
+      { name: "Autopsy" },
+    ],
+    scripting: [{ name: "Python" }, { name: "Bash" }, { name: "JavaScript" }],
+    infrastructure: [
+      { name: "Linux Hardening" },
+      { name: "Windows Hardening" },
+      { name: "IDS/IPS" },
+      { name: "IPTABLES" },
+    ],
+    methodologies: [
+      { name: "OWASP Top 10" },
+      { name: "CVSS" },
+      { name: "NIST CSF" },
+      { name: "Threat Modeling" },
+      { name: "MITRE ATT&CK" },
+      { name: "Atomic Red Team" },
+      { name: "ISO 27001" },
     ],
     // Technical Skills
     programmingLanguages: [
       {
-        name: "JavaScript",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
-      },
-      {
         name: "TypeScript",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
       },
       {
         name: "C++",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg",
       },
       {
         name: "C#",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg",
-      },
-      {
-        name: "Python",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
       },
       {
         name: "Java",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
       },
     ],
     frameworks: [
       {
         name: "React",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
       },
       {
         name: "Next.js",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
       },
       {
         name: "Node JS",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
       },
       {
         name: "DotNet Core",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg",
       },
       {
         name: "Tailwind CSS",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg",
       },
       {
         name: "Bootstrap",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg",
       },
       {
         name: "Material UI",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg",
       },
     ],
     tools: [
       {
         name: "Git",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
       },
       {
         name: "GitHub",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
       },
       {
         name: "Tortoise Git",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tortoisegit/tortoisegit-original.svg",
       },
       {
         name: "VS Code",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg",
-      },
-      {
-        name: "Ubuntu",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg",
       },
       {
         name: "Prisma",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg",
       },
       {
         name: "MongoDB",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
       },
       {
         name: "PostgreSQL",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
       },
       {
         name: "Postman",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg",
       },
     ],
     ml: [
       {
         name: "Tensorflow",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg",
       },
       {
         name: "keras",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg",
       },
       {
         name: "Anaconda",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg",
       },
       {
         name: "Jupyter",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg",
       },
       {
         name: "Kaggle",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg",
       },
       {
         name: "Power Bi",
-        icon: "/power bi.png", // a local icon for Power BI
       },
       {
         name: "Google Locker Studio",
-        icon: "/google looker.png", // a local icon for google looker
       },
       {
         name: "Google Colab",
-        icon: "/colab.svg", // a local icon for google looker
-      },
-    ],
-    cyber: [
-      {
-        name: "Kali Linux",
-        icon: "/icons/kali.svg",
-      },
-      {
-        name: "Parrot OS",
-        icon: "/icons/parrot.svg",
-      },
-
-      {
-        name: "Burpsuite",
-        icon: "/icons/burp.svg",
-      },
-      {
-        name: "Metasploit",
-        icon: "/icons/metasploit.svg",
-      },
-      {
-        name: "Nmap",
-        icon: "/icons/nmap.svg",
-      },
-      {
-        name: "Wireshark",
-        icon: "/icons/wireshark.svg",
       },
     ],
   },
 
   // Education Information
   education: [
+    {
+      degree: "Professional M.Sc. in Information & Cybersecurity",
+      institution: "University of Dhaka",
+      location: "Dhaka, Bangladesh",
+      period: "February 2026 - August 2027",
+      description:
+        "During my postgraduate study in information and cybersecurity, I have gained knowledge on Communication & Networking Protocols, Information System Security, Software Security, Network Security, Digital forensics, Privacy & Ethics, Information Security Management and Cloud Security.",
+    },
     {
       degree: "Bachelor of Software Engineering",
       institution: "Daffodil International University",
@@ -261,9 +236,14 @@ export const portfolioConfig = {
       company: "Nagad Ltd",
       position: "Executive - Information Security",
       period: "September 2025- Present",
-      description: `Working as Executive – Information Security at Nagad Ltd., I am responsible for ensuring the security, availability, and integrity of the organization’s DFS systems. 
-        My duties include continuous firewall monitoring and reporting, analyzing logs, identifying suspicious activities, and escalating potential threats to maintain a strong security posture. I coordinate with third-party vendors to conduct Vulnerability Assessment and Penetration Testing (VAPT) on DFS systems, track remediation progress, and share detailed reports with relevant stakeholders. I also handle IP whitelisting requests and software installation request on the server, ensuring proper validation, risk assessment, and secure implementation according to policy guidelines. Additionally, I manage and coordinate security-related requests from other internal teams, ensuring timely support while maintaining compliance with organizational security standards. 
-        My goal is to strengthen the organization’s defense mechanisms, ensure regulatory compliance, and proactively reduce security risks across systems and wwwwwwwwwwwwwwwwwwwwoperations.`,
+      highlights: [
+        "Vulnerability Management: deployed VA agents across endpoints and servers, ran scheduled Nessus scans, and validated remediation by CVSS severity and business impact.",
+        "Mobile & Web AppSec: ran static and dynamic assessments of Android/iOS apps with Appknox and MobSF, and coordinated VAPT for enterprise web systems.",
+        "Hardening & Migration: applied baseline OS hardening on RHEL 9 and Windows 11, and supported the DFS migration while preserving access controls and data integrity.",
+        "Firewall & Monitoring: monitored Cisco and Palo Alto firewalls and log analytics, reducing MTTD through alert triage and correlation.",
+        "Digital Risk Protection: used CTM360 to monitor the external attack surface, brand impersonation, fraudulent domains and rogue apps, driving takedowns.",
+        "GRC: maintained security policies, SOPs and standards, and ran third-party risk assessments and user access reviews.",
+      ],
     },
   ],
 
@@ -451,6 +431,55 @@ export const portfolioConfig = {
   // Projects Information
   projects: [
     {
+      title: "DLP & Threat Detection Lab",
+      period: "Ongoing",
+      description:
+        "Multi-VM enterprise simulation with Wazuh and Suricata, custom PCRE-based DLP signatures for PII and card-pattern exfiltration, and FIM feeding a unified SOC dashboard.",
+      tags: ["Wazuh", "Suricata", "Linux", "VirtualBox"],
+      link: "",
+    },
+    {
+      title: "Insider Threat & Data Exfiltration Forensics",
+      period: "Nov 2026",
+      description:
+        "Dead-box investigation of a Windows 7 E01 image in Autopsy, tracing IP theft via Google Drive, USB and CD-R, and identifying anti-forensic wiping.",
+      tags: ["Autopsy", "Windows Registry", "OST Analysis"],
+      link: "",
+    },
+    {
+      title: "Adversary Emulation & SIEM Detection Lab",
+      period: "May 2026",
+      description:
+        "Purple-team lab with Splunk and Sysmon; Atomic Red Team scenarios mapped to MITRE ATT&CK with custom SPL detections.",
+      tags: ["Splunk", "Sysmon", "Atomic Red Team", "MITRE ATT&CK"],
+      link: "https://github.com/abid0-07/<repo>",
+    },
+    {
+      title: "Endpoint Threat Detection Lab",
+      period: "May 2026",
+      description:
+        "Custom Wazuh XML rules mapped to T1055 and T1547.001, plus ClickFix and Startup-folder persistence simulations.",
+      tags: ["Wazuh", "Sysmon", "Kali Linux"],
+      link: "",
+    },
+    {
+      title: "Network Intrusion Detection & IR Lab",
+      period: "May 2026",
+      description:
+        "Custom Suricata rules for RedLine Stealer C2 and SYN floods, a Filebeat to Elasticsearch/Kibana pipeline, and logged iptables containment.",
+      tags: ["Suricata", "ELK", "iptables"],
+      link: "",
+    },
+    {
+      title: "Offensive Security & VA Lab",
+      period: "Dec 2025",
+      description:
+        "Segmented host-only lab; BlueKeep (CVE-2019-0708) exploitation via Metasploit, web and Linux pentests, and CVSS-rated Nessus/Acunetix reports.",
+      tags: ["Metasploit", "Nmap", "Nessus", "Burp Suite"],
+      link: "",
+    },
+
+    {
       title: "Online Shop",
       description:
         "A minimal online shop app with product listing, cart, and checkout features.",
@@ -478,134 +507,24 @@ export const portfolioConfig = {
       tags: ["Python", "Pandas", "NumPy", "Google Locker"],
       link: "https://github.com/abid0-07/IBM-data-analyst",
     },
-
-    // {
-    //   title: "WePost- A modern, minimalistic social platform.",
-    //   description:
-    //     "WePost is a modern, minimalistic social platform for sharing posts, like, follow, and engaging in comments etc.",
-    //   tags: ["Tanstack-Query", "PostgreSQL", "Shadcn Ui", "Nextjs"],
-    //   link: "https://we-post-dev.vercel.app",
-    // },
-    // {
-    //   title: "Devzone- A community chat app for devs",
-    //   description:
-    //     "DevZone is the ultimate chat platform for developers to connect, collaborate, and code together. Join the conversation and level up your coding journey.",
-    //   tags: ["Zustand", "Supabase", "Shadcn Ui", "Nextjs"],
-    //   link: "https://devzone-ti.vercel.app/",
-    // },
-    // {
-    //   title: "itZmyLink- One Page many Links",
-    //   description:
-    //     "itZmyLink is a simple platform where user can create a personalized page to showcase all your social media profiles in one place. ",
-    //   tags: ["Nextjs", "Typescript", "Shadcn Ui"],
-    //   link: "https://github.com/taqui-786/itZmyLink",
-    // },
-    // {
-    //   title: "GitEstimate- Github estimate worth generator",
-    //   description:
-    //     "GitEstimate is a simple fun tool where user can generate their github estimate worth card just by entering their github username. ",
-    //   tags: ["Nextjs", "Typescript", "Shadcn Ui"],
-    //   link: "https://github.com/taqui-786/GitEstimate",
-    // },
-    // {
-    //   title: "Mixcn-ui- Reusable components for Nextjs",
-    //   description:
-    //     "This is Nextjs app with a Collection of Nextjs Components - (Currently under Devlelopment) ",
-    //   tags: ["Nextjs", "Shadcnui", "Npx", "Library"],
-    //   link: "https://mixcn-ui.vercel.app",
-    // },
-    // {
-    //   title: "Rupeespot- All deals Product in one place",
-    //   description:
-    //     "This is a free tool to check price history charts for millions of products for popular Indian stores such as Amazon and Flipkart. ",
-    //   tags: ["Nextjs", "Freelancing", "MySQL"],
-    //   link: "https://rupeespot.com/",
-    // },
-    // {
-    //   title: "Formcraft- Build Type-Safe Forms with Zero Effort",
-    //   description:
-    //     "Create production-ready forms with Zod validation, React Hook Form, and TypeScript. Design, customize, and deploy in minutes.",
-    //   tags: ["Nextjs", "Shadcnui", "Zod", "React Hook Form "],
-    //   link: "https://formcraft-ti.vercel.app/",
-    // },
-    // {
-    //   title: "KryptoKapital- Investing in Cryptocurreny",
-    //   description:
-    //     "This is a platform for learning about cryptocurrency with many tools and festures. It is very big project. ",
-    //   tags: ["Nextjs", "Freelancing", "Supabase"],
-    //   link: "https://pro.kryptokapital.info/",
-    // },
-    // {
-    //   title: "FriendZ - A social media Platform",
-    //   description:
-    //     "FriendZ is a social media app made with modern tech stacks such as redis, Authjs etc. A user can Create, delete, like, comment Post. ",
-    //   tags: ["Redis", "Authjs", "Typescript", "Nextjs"],
-    //   link: "https://github.com/taqui-786/project-friendz",
-    // },
-    // {
-    //   title: "ChatApp- Simple instagram clone",
-    //   description:
-    //     "ChatApp is similar to instagram, you can create, edit, delete, like,comment, post and  Follow, unfollow users",
-    //   tags: ["Reactjs", "Javascript"],
-    //   link: "https://github.com/taqui-786/chatapp-api",
-    // },
-    // {
-    //   title: "Devletter - A Newsletter for devs",
-    //   description:
-    //     "Devletter ia a newsletter subscribing single page app made with Nextjs and Tailwindcss.",
-    //   tags: ["Nextjs", "Tailwindcss"],
-    //   link: "https://github.com/taqui-786/Devletter",
-    // },
-    // {
-    //   title: "CrouMaker - A Crousal Maker App",
-    //   description:
-    //     "Crousal Maker is a tool with in-built crousals templates edit and download it in any format.",
-    //   tags: ["Nextjs", "jsPDF", "html2canvas", "Shadcn Ui"],
-    //   link: "https://github.com/taqui-786/crousal-maker",
-    // },
   ],
 
   // More Links Information
   moreLinks: [
-    // {
-    //   title: "Dev.to",
-    //   description:
-    //     "I write blogs on web development, trending tech stacks or javascript guide or tips in Dev.to ",
-    //   link: "https://dev.to/random_ti",
-    // },
+    
     {
       title: "Hashnode",
       description:
         "I write blogs on web development,machine learning trending tech stacks or javascript guide or tips in Hashnode",
       link: "https://hashnode.com/@abdullahalabid",
     },
-    // {
-    //   title: "Medium",
-    //   description:
-    //     "I write blogs on web development, trending tech stacks or javascript guide or tips in Medium",
-    //   link: "https://medium.com/@mdtaqui.jhar",
-    // },
+   
     {
       title: "Daily.Dev",
       description: "I am also the member of Daily Dev squads.",
       link: "https://app.daily.dev/abdullahalabid",
     },
-    // {
-    //   title: "Gumroad",
-    //   description:
-    //     "I also sell digital products on gumroad like Notion Templates and web projects etc.",
-    //   link: "https://mdtaquijhar.gumroad.com/",
-    // },
-    // {
-    //   title: "Buy Me a coffee",
-    //   description:
-    //     "Supports my content quality, new topics, and project creation.",
-    //   link: "https://www.buymeacoffee.com/taquidevloper",
-    // },
   ],
 
-  // API Keys (should be in .env but referenced here)
-  apiKeys: {
-    resendApiKey: "YOUR_RESEND_API_KEY", // This should be loaded from environment variables in a real app
-  },
+  
 };

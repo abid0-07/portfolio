@@ -39,7 +39,11 @@ const experiencePage = () => {
                 {exp.position}, <br /> {exp.company}
               </div>
               <p className="font-inter text-base w-full text-primary max-sm:text-sm max-sm:leading-5">
-                {exp.description}
+                <ul className="list-disc pl-5 flex flex-col gap-1 font-inter text-base text-primary max-sm:text-sm">
+                  {exp.highlights.map((h, i) => (
+                    <li key={i}>{h}</li>
+                  ))}
+                </ul>
               </p>
             </FramerWrapper>
           </div>

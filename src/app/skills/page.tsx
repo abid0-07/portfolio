@@ -43,6 +43,38 @@ const skillPage = () => {
           </FramerWrapper>
           <FramerWrapper y={100} delay={0.3} className="block w-full">
             <h1 className="gap-2 text-2xl font-outfit text-primary font-semibold flex text_underline relative max-sm:text-xl mb-4">
+              Security Tools
+            </h1>
+            <div className="w-full grid grid-cols-7 max-lg:grid-cols-4 max-md:grid-cols-3 max-sm:grid-cols-2 gap-4">
+              <SkillsFooter items={portfolioConfig.skills.securityTools} />
+            </div>
+          </FramerWrapper>
+          <FramerWrapper y={100} delay={0.3} className="block w-full">
+            <h1 className="gap-2 text-2xl font-outfit text-primary font-semibold flex text_underline relative max-sm:text-xl mb-4">
+              Scripting
+            </h1>
+            <div className="w-full grid grid-cols-7 max-lg:grid-cols-4 max-md:grid-cols-3 max-sm:grid-cols-2 gap-4">
+              <SkillsFooter items={portfolioConfig.skills.scripting} />
+            </div>
+          </FramerWrapper>
+          <FramerWrapper y={100} delay={0.3} className="block w-full">
+            <h1 className="gap-2 text-2xl font-outfit text-primary font-semibold flex text_underline relative max-sm:text-xl mb-4">
+              Infrastructure Security
+            </h1>
+            <div className="w-full grid grid-cols-7 max-lg:grid-cols-4 max-md:grid-cols-3 max-sm:grid-cols-2 gap-4">
+              <SkillsFooter items={portfolioConfig.skills.infrastructure} />
+            </div>
+          </FramerWrapper>
+          <FramerWrapper y={100} delay={0.3} className="block w-full">
+            <h1 className="gap-2 text-2xl font-outfit text-primary font-semibold flex text_underline relative max-sm:text-xl mb-4">
+              Standard & Frameworks
+            </h1>
+            <div className="w-full grid grid-cols-7 max-lg:grid-cols-4 max-md:grid-cols-3 max-sm:grid-cols-2 gap-4">
+              <SkillsFooter items={portfolioConfig.skills.methodologies} />
+            </div>
+          </FramerWrapper>
+          <FramerWrapper y={100} delay={0.3} className="block w-full">
+            <h1 className="gap-2 text-2xl font-outfit text-primary font-semibold flex text_underline relative max-sm:text-xl mb-4">
               Programming Languages
             </h1>
             <div className="w-full grid grid-cols-7 max-lg:grid-cols-4 max-md:grid-cols-3 max-sm:grid-cols-2 gap-4">
@@ -59,14 +91,7 @@ const skillPage = () => {
               <SkillsFooter items={portfolioConfig.skills.frameworks} />
             </div>
           </FramerWrapper>
-          <FramerWrapper className="block w-full" y={100} delay={0.34}>
-            <h1 className="gap-2 text-2xl font-outfit text-primary font-semibold flex text-underline relative max-sm:text-xl mb-4">
-              Cyber Security
-            </h1>
-            <div className="w-full grid grid-cols-7 max-lg:grid-cols-4 max-md:grid-cols-3 max-sm:grid-cols-2 gap-4">
-              <SkillsFooter items={portfolioConfig.skills.cyber} />
-            </div>
-          </FramerWrapper>
+          
           <FramerWrapper className="block w-full" y={100} delay={0.34}>
             <h1 className="gap-2 text-2xl font-outfit text-primary font-semibold flex text-underline relative max-sm:text-xl mb-4">
               Tools & Technologies
