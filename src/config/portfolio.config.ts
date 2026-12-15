@@ -25,30 +25,26 @@ export const portfolioConfig = {
       "Abdullah Al Abid",
       "abdullah al abid",
       "abid",
-      "software engineer",
-      "full stack developer",
-      "web developer",
-      "react developer",
-      "next.js developer",
-      "javascript developer",
-      "typescript developer",
-      "portfolio",
-      "bangladesh developer",
-      "dhaka developer",
-      "daffodil university",
-      "software engineering",
-      "web development",
-      "frontend developer",
-      "backend developer",
-      "programmer",
-      "coding",
-      "tech",
-      "developer portfolio",
+      "information security engineer",
+      "cybersecurity",
+      "application security",
+      "vulnerability management",
+      "vapt",
+      "penetration testing",
+      "mobile application security",
+      "detection engineering",
+      "siem",
+      "threat hunting",
+      "grc",
+      "nagad",
+      "bangladesh cybersecurity",
+      "dhaka",
+      "university of dhaka",
+      "daffodil international university",
+      "security portfolio",
       "abdullah abid portfolio",
       "@abid_0306",
       "github.com/abid0-07",
-      "cybersecurity enthusiast",
-      "soc analyst",
     ],
     authors: [
       {
@@ -100,13 +96,14 @@ export const portfolioConfig = {
       { name: "Splunk" },
       { name: "Wazuh" },
       { name: "Autopsy" },
+      { name: "Atomic Red Team" },
     ],
     scripting: [{ name: "Python" }, { name: "Bash" }, { name: "JavaScript" }],
     infrastructure: [
       { name: "Linux Hardening" },
       { name: "Windows Hardening" },
       { name: "IDS/IPS" },
-      { name: "IPTABLES" },
+      { name: "iptables" },
     ],
     methodologies: [
       { name: "OWASP Top 10" },
@@ -114,7 +111,6 @@ export const portfolioConfig = {
       { name: "NIST CSF" },
       { name: "Threat Modeling" },
       { name: "MITRE ATT&CK" },
-      { name: "Atomic Red Team" },
       { name: "ISO 27001" },
     ],
     // Technical Skills
@@ -140,10 +136,10 @@ export const portfolioConfig = {
         name: "Next.js",
       },
       {
-        name: "Node JS",
+        name: "Node.js",
       },
       {
-        name: "DotNet Core",
+        name: ".NET Core",
       },
       {
         name: "Tailwind CSS",
@@ -183,10 +179,10 @@ export const portfolioConfig = {
     ],
     ml: [
       {
-        name: "Tensorflow",
+        name: "TensorFlow",
       },
       {
-        name: "keras",
+        name: "Keras",
       },
       {
         name: "Anaconda",
@@ -198,10 +194,10 @@ export const portfolioConfig = {
         name: "Kaggle",
       },
       {
-        name: "Power Bi",
+        name: "Power BI",
       },
       {
-        name: "Google Locker Studio",
+        name: "Looker Studio",
       },
       {
         name: "Google Colab",
@@ -233,9 +229,9 @@ export const portfolioConfig = {
 
   experience: [
     {
-      company: "Nagad Ltd",
+      company: "Nagad Limited",
       position: "Executive - Information Security",
-      period: "September 2025- Present",
+      period: "September 2025 – Present",
       highlights: [
         "Vulnerability Management: deployed VA agents across endpoints and servers, ran scheduled Nessus scans, and validated remediation by CVSS severity and business impact.",
         "Mobile & Web AppSec: ran static and dynamic assessments of Android/iOS apps with Appknox and MobSF, and coordinated VAPT for enterprise web systems.",
@@ -290,7 +286,7 @@ export const portfolioConfig = {
     {
       title: "Web Fundamentals",
       issuer: "TryHackMe",
-      issueDate: "January, 2026",
+      issueDate: "January 2026",
       description:
         "Comprehensive multi-course series with basic to advanced concepts of website fundamentals. This includes how websites works, how they are structured and where the vulnerability usually occurs.",
       credentialUrl:
@@ -311,7 +307,7 @@ export const portfolioConfig = {
     {
       title: "Jr Penetration Tester",
       issuer: "TryHackMe",
-      issueDate: "January, 2026",
+      issueDate: "January 2026",
       description:
         "Comprehensive multi-course series for basic to advanced concepts of penetration testing and vulnerability assessment.",
       credentialUrl:
@@ -324,6 +320,40 @@ export const portfolioConfig = {
         "Vulnerability Research",
         "Metasploit Framework",
         "Privilege Escalation",
+      ],
+    },
+    {
+      title: "Web Application Pentesting",
+      issuer: "TryHackMe",
+      issueDate: "", // TODO: add the date shown on the certificate
+      description:
+        "Hands-on learning path covering manual web application penetration testing, from authentication flaws to server-side and client-side attacks, using Burp Suite throughout.",
+      credentialUrl:
+        "https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-I4ABDG2RF5.pdf",
+      skills: [
+        "Web Application Penetration Testing",
+        "Burp Suite",
+        "Authentication Attacks",
+        "Injection Attacks",
+        "Server-Side Attacks",
+        "Client-Side Attacks",
+        "OWASP Top 10",
+      ],
+    },
+    {
+      title: "Cyber Security & Ethical Hacking",
+      issuer: "Ostad",
+      issueDate: "", // TODO: add the date shown on the certificate
+      description:
+        "Instructor-led course on the foundations of cyber security and ethical hacking, covering reconnaissance, vulnerability assessment and exploitation techniques.",
+      credentialUrl:
+        "https://drive.google.com/file/d/1mEMONqTNvUQJETW_IsqzBL728tfAYOkV/view?usp=sharing",
+      skills: [
+        "Ethical Hacking",
+        "Reconnaissance",
+        "Vulnerability Assessment",
+        "Exploitation",
+        "Kali Linux",
       ],
     },
     {
@@ -452,7 +482,7 @@ export const portfolioConfig = {
       description:
         "Purple-team lab with Splunk and Sysmon; Atomic Red Team scenarios mapped to MITRE ATT&CK with custom SPL detections.",
       tags: ["Splunk", "Sysmon", "Atomic Red Team", "MITRE ATT&CK"],
-      link: "https://github.com/abid0-07/<repo>",
+      link: "https://github.com/abid0-07/splunk-log-analysis",
     },
     {
       title: "Endpoint Threat Detection Lab",
@@ -476,14 +506,14 @@ export const portfolioConfig = {
       description:
         "Segmented host-only lab; BlueKeep (CVE-2019-0708) exploitation via Metasploit, web and Linux pentests, and CVSS-rated Nessus/Acunetix reports.",
       tags: ["Metasploit", "Nmap", "Nessus", "Burp Suite"],
-      link: "",
+      link: "https://github.com/abid0-07/home-lab-setup",
     },
 
     {
       title: "Online Shop",
       description:
         "A minimal online shop app with product listing, cart, and checkout features.",
-      tags: ["Node.js, Express", "MongoDB"],
+      tags: ["Node.js", "Express", "MongoDB"],
       link: "https://github.com/abid0-07/online-shop",
     },
     {
@@ -504,7 +534,7 @@ export const portfolioConfig = {
       title: "Job Posting Analysis",
       description:
         "Collected data from job posting websites and performed analysis.",
-      tags: ["Python", "Pandas", "NumPy", "Google Locker"],
+      tags: ["Python", "Pandas", "NumPy", "Looker Studio"],
       link: "https://github.com/abid0-07/IBM-data-analyst",
     },
   ],

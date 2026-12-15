@@ -18,14 +18,14 @@ const educationPage = () => {
       <div className="w-full h-fit flex flex-col">
         {portfolioConfig.education.map((edu, index) => (
           <div
-            className="w-full h-fit flex max-sm:flex-col max-sm:gap-2"
+            className="w-full h-fit flex max-md:flex-col max-md:gap-2"
             key={index}
           >
             <FramerWrapper
               y={0}
               x={-100}
               delay={0.35 + index * 0.1}
-              className="w-1/4 max-sm:w-full font-outfit flex items-center justify-evenly max-sm:justify-start text-lg max-sm:text-base font-semibold"
+              className="w-1/4 max-md:w-full font-outfit flex items-center justify-evenly max-md:justify-start text-lg max-sm:text-base font-semibold"
             >
               {edu.period}
             </FramerWrapper>
@@ -33,7 +33,7 @@ const educationPage = () => {
               y={0}
               x={100}
               delay={0.35 + index * 0.1}
-              className="relative w-3/4 max-sm:w-full border-l-4 max-sm:border-l-2 border-l-[#3c3c3c] p-4 max-sm:p-3 gap-3 education_point"
+              className="relative w-3/4 max-md:w-full border-l-4 max-sm:border-l-2 border-l-[#3c3c3c] p-4 max-sm:p-3 gap-3 education_point"
             >
               <div className="text-2xl font-outfit max-sm:text-xl font-bold">
                 {edu.degree}, <br /> {edu.institution}

@@ -34,7 +34,8 @@ const ScrollContainer: React.FC<ScrollContainerProps> = ({
       const windowHeight = window.innerHeight;
       const documentHeight = document.documentElement.scrollHeight;
       const totalDocumentHeight = documentHeight - windowHeight;
-      const scrollPercent = (scrollTop / totalDocumentHeight) * 100;
+      const scrollPercent =
+        totalDocumentHeight > 0 ? (scrollTop / totalDocumentHeight) * 100 : 0;
       setScrollPercentage(scrollPercent);
     };
 
@@ -42,15 +43,17 @@ const ScrollContainer: React.FC<ScrollContainerProps> = ({
     checkScrollable();
     handleScroll();
 
-    window.addEventListener("scroll", handleScroll);
-    window.addEventListener("resize", () => {
+    const handleResize = () => {
       checkDevice();
       checkScrollable();
-    });
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener("resize", handleResize);
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("resize", checkScrollable);
+      window.removeEventListener("resize", handleResize);
     };
   }, []);
 
@@ -82,12 +85,12 @@ const ScrollContainer: React.FC<ScrollContainerProps> = ({
         {children}
       </div>
 
-      {/* Scroll to Top Button - Back to normal position since no bottom nav */}
+      {/* Scroll to Top Button - sits above the mobile bottom bar */}
       {isScrollable && scrollPercentage > 20 && (
         <button
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           className={cn(
-            "fixed bottom-6 right-6 z-50 p-3 bg-primary text-primary-foreground rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110 mobile-nav-button"
+            "fixed bottom-6 right-6 z-40 max-sm:bottom-24 max-sm:right-4 p-3 bg-primary text-primary-foreground rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110 mobile-nav-button"
           )}
           aria-label="Scroll to top"
         >

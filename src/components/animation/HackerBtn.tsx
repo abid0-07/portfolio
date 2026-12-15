@@ -25,13 +25,10 @@ const HackerBtn = ({ label }: { label: string }) => {
 
   const handleDownload = () => {
     try {
-      // You can replace this with the actual path to your CV file
-      // For now, we'll create a placeholder functionality
-      // const cvUrl = "/resume.pdf"; // Add your CV file to the public folder
-      const cvUrl = "/Abdullah Al Abid.pdf";
+      const cvUrl = "/Abdullah_Al_Abid.pdf";
       const link = document.createElement("a");
       link.href = cvUrl;
-      link.download = "Abdullah Al Abid.pdf";
+      link.download = "Abdullah_Al_Abid_CV.pdf";
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);

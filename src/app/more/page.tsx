@@ -25,24 +25,24 @@ const morePage = () => {
       <div className="flex flex-col gap-3">
         <Heading>More</Heading>
       </div>
-      <div className="h-auto w-full flex flex-wrap gap-3 max-sm:gap-2 p-2 max-sm:p-1">
+      <div className="grid h-auto w-full grid-cols-1 gap-4 p-2 max-sm:p-1 md:grid-cols-2 xl:grid-cols-3">
         {portfolioConfig.moreLinks.map((value, indx) => {
           return (
             <FramerWrapper
               key={indx}
-              className="max-w-[32%] max-lg:max-w-full"
+              className="h-full w-full"
               y={0}
               scale={0.8}
               delay={indx / 4}
               duration={0.15}
             >
-              <Card className="w-full max-sm:text-sm">
+              <Card className="flex h-full w-full flex-col max-sm:text-sm">
                 <CardHeader className="max-sm:pb-4">
                   <CardTitle className="max-sm:text-base">
                     {value.title}
                   </CardTitle>
                 </CardHeader>
-                <CardContent className="max-sm:py-2">
+                <CardContent className="flex-grow max-sm:py-2">
                   <p className="text-base font-inter max-sm:text-sm">
                     {value.description}
                   </p>
@@ -50,7 +50,8 @@ const morePage = () => {
                 <CardFooter className="max-sm:pt-2">
                   <Link
                     href={value.link}
-                    target="blank"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={cn(
                       buttonVariants({ variant: "default", size: "lg" }),
                       "w-full gap-3 max-sm:text-sm max-sm:py-2 max-sm:gap-2"

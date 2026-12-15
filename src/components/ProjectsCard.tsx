@@ -16,7 +16,8 @@ interface ProjectCardProps {
     title: string;
     description: string;
     tags: string[];
-    link: string;
+    link?: string;
+    period?: string;
   };
   num: number;
 }
@@ -24,7 +25,7 @@ interface ProjectCardProps {
 const ProjectCards: React.FC<ProjectCardProps> = ({ value, num }) => {
   return (
     <FramerWrapper 
-      className="max-w-[32%] max-lg:max-w-full" 
+      className="h-full w-full" 
       y={0} 
       scale={0.8} 
       delay={num/4} 
@@ -33,6 +34,9 @@ const ProjectCards: React.FC<ProjectCardProps> = ({ value, num }) => {
       <Card className="w-full h-full flex flex-col hover:shadow-lg transition-all duration-300 border-2">
         <CardHeader className="pb-2">
           <CardTitle className="text-xl font-bold text-primary">{value.title}</CardTitle>
+          {value.period && (
+            <p className="text-sm text-muted-foreground">{value.period}</p>
+          )}
         </CardHeader>
         
         <CardContent className="flex-grow flex flex-col gap-4">
@@ -66,7 +70,8 @@ const ProjectCards: React.FC<ProjectCardProps> = ({ value, num }) => {
           </div>
         </CardContent>
 
-        <CardFooter className="pt-2 ">
+        {value.link && (
+        <CardFooter className="pt-2">
           <Link
             href={value.link}
             target="_blank"
@@ -83,6 +88,7 @@ const ProjectCards: React.FC<ProjectCardProps> = ({ value, num }) => {
             <ArrowUpRight className="h-4 w-4 ml-1 hidden group-hover:block -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200" />
           </Link>
         </CardFooter>
+        )}
       </Card>
     </FramerWrapper>
   );

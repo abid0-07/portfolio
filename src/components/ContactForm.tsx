@@ -26,7 +26,7 @@ const ContactForm = () => {
             Send me a mail.
           </CardTitle>
           <CardDescription className="max-sm:text-sm">
-            Once form is submit you will be redirect to home page.
+            Once the form is submitted, you will be redirected to the home page.
           </CardDescription>
         </CardHeader>
         <CardContent className="max-sm:px-4">
@@ -35,8 +35,10 @@ const ContactForm = () => {
               Name
             </Label>
             <Input
+              id="name"
               type="text"
               name="name"
+              autoComplete="name"
               required
               placeholder="Enter your name"
               className="max-sm:h-10"
@@ -47,8 +49,10 @@ const ContactForm = () => {
               Email
             </Label>
             <Input
+              id="email"
               type="email"
               name="SenderEmail"
+              autoComplete="email"
               required
               placeholder="Enter your email"
               className="max-sm:h-10"
@@ -59,10 +63,11 @@ const ContactForm = () => {
               Your Message
             </Label>
             <textarea
+              id="message"
               placeholder="Your message here..."
               name="message"
               required
-              className="resize-none flex min-h-[80px] max-sm:min-h-[60px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+              className="resize-none flex min-h-[80px] max-sm:min-h-[60px] w-full rounded-md border border-input bg-background px-3 py-2 text-base md:text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
             ></textarea>
           </div>
         </CardContent>

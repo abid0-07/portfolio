@@ -1,5 +1,7 @@
+import tailwindcssAnimate from "tailwindcss-animate";
+
 /** @type {import('tailwindcss').Config} */
-module.exports = {
+const config = {
   darkMode: ["class"],
   content: [
     "./pages/**/*.{ts,tsx}",
@@ -8,12 +10,7 @@ module.exports = {
     "./src/**/*.{ts,tsx}",
   ],
   theme: {
-    screens: {
-      sm: "480px",
-      md: "720px",
-      lg: "976px",
-      xl: "1440px",
-    },
+    
     container: {
       center: true,
       padding: "2rem",
@@ -83,5 +80,7 @@ module.exports = {
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [tailwindcssAnimate],
 };
+
+export default config;

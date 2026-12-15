@@ -41,7 +41,9 @@ const SocialLinks = () => {
         return (
           <FramerWrapper key={indx} delay={timing} y={50}>
             <Link
-              target="blank"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={itm.name}
               href={itm.link}
               className={cn(
                 buttonVariants({ variant: "outline", size: "icon" })

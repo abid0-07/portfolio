@@ -2,8 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-
-
 @layer base {
   :root {
     --background: 0 0% 100%;
@@ -84,10 +82,13 @@
 
   html {
     scroll-behavior: smooth;
-    -webkit-overflow-scrolling: touch;
-    overscroll-behavior: contain;
-    /* Better mobile touch scrolling */
-    touch-action: pan-y;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    /* clip (not hidden) stops sideways scroll without creating a scroll container */
+    overflow-x: hidden;
+    overflow-x: clip;
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--primary-sky)) hsl(var(--muted));
   }
 
   body {
@@ -99,41 +100,11 @@
         #e2e8f0 60%,
         #f1f5f9 80%,
         #ffffff 100%);
+    /* dvh follows the mobile address bar; vh is the fallback */
     min-height: 100vh;
+    min-height: 100dvh;
     overflow-x: hidden;
-    scroll-behavior: smooth;
-    -webkit-overflow-scrolling: touch;
-    /* Enable hardware acceleration for smoother scrolling */
-    transform: translateZ(0);
-    -webkit-transform: translateZ(0);
-    /* Better mobile scroll performance */
-    will-change: scroll-position;
-  }
-
-  /* Custom Scrollbar Styles */
-  ::-webkit-scrollbar {
-    width: 8px;
-  }
-
-  ::-webkit-scrollbar-track {
-    background: hsl(var(--muted));
-    border-radius: 4px;
-  }
-
-  ::-webkit-scrollbar-thumb {
-    background: hsl(var(--primary-sky));
-    border-radius: 4px;
-    transition: background 0.2s ease;
-  }
-
-  ::-webkit-scrollbar-thumb:hover {
-    background: hsl(var(--primary));
-  }
-
-  /* Firefox scrollbar */
-  html {
-    scrollbar-width: thin;
-    scrollbar-color: hsl(var(--primary-sky)) hsl(var(--muted));
+    overflow-x: clip;
   }
 
   .dark body {
@@ -145,14 +116,35 @@
         #1e293b 80%,
         #0f172a 100%);
   }
+
+  /* Custom scrollbar: only where there is a real pointer (desktop) */
+  @media (hover: hover) and (pointer: fine) {
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: hsl(var(--muted));
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: hsl(var(--primary-sky));
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: hsl(var(--primary));
+    }
+  }
 }
 
-/* CUSTOM CSS  */
+/* ---------- Custom components ---------- */
 .name_underline::after {
   content: "";
   display: block;
   width: 6rem;
-  height: .6rem;
+  height: 0.6rem;
   background-color: hsl(var(--primary-sky));
 }
 
@@ -162,7 +154,7 @@
   top: 100%;
   display: block;
   width: 2rem;
-  height: .3rem;
+  height: 0.3rem;
   background-color: hsl(var(--primary-sky));
   margin-bottom: 2rem;
 }
@@ -181,7 +173,7 @@
   box-shadow: 0 2px 5px 2px hsl(var(--primary-sky));
 }
 
-/* Scroll Container Classes */
+/* Scroll container */
 .scroll-container {
   scrollbar-width: thin;
   scrollbar-color: hsl(var(--primary-sky)) transparent;
@@ -204,11 +196,6 @@
   background: hsl(var(--primary));
 }
 
-/* Smooth scroll behavior for anchor links */
-html {
-  scroll-behavior: smooth;
-}
-
 /* Hide scrollbar but keep functionality */
 .hide-scrollbar {
   -ms-overflow-style: none;
@@ -219,301 +206,79 @@ html {
   display: none;
 }
 
-/* TEXT ROTATOR STYLES  */
+/* Tap feedback for nav buttons (no grey flash, no double-tap zoom delay) */
+.mobile-nav-button {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Download button */
+.download-btn {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 10;
+}
+
+@media (hover: hover) {
+  .download-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* ---------- Text rotator ---------- */
 .animate-text-slide {
   animation: text-slide 12s cubic-bezier(0.83, 0, 0.17, 1) infinite;
 }
 
 @keyframes text-slide {
-
-  0%,
-  10% {
-    transform: translateY(0%);
-  }
-
-  /* 1st text */
-  16%,
-  26% {
-    transform: translateY(-16.66%);
-  }
-
-  /* 2nd */
-  33%,
-  43% {
-    transform: translateY(-33.33%);
-  }
-
-  /* 3rd */
-  50%,
-  60% {
-    transform: translateY(-50%);
-  }
-
-  /* 4th */
-  66%,
-  76% {
-    transform: translateY(-66.66%);
-  }
-
-  /* 5th */
-  83%,
-  93% {
-    transform: translateY(-83.33%);
-  }
-
-  /* 6th */
-  100% {
-    transform: translateY(-100%);
-  }
+  0%, 10%  { transform: translateY(0%); }
+  16%, 26% { transform: translateY(-16.66%); }
+  33%, 43% { transform: translateY(-33.33%); }
+  50%, 60% { transform: translateY(-50%); }
+  66%, 76% { transform: translateY(-66.66%); }
+  83%, 93% { transform: translateY(-83.33%); }
+  100%     { transform: translateY(-100%); }
 }
 
-/* Mobile-specific optimizations */
-@media (max-width: 640px) {
-
-  /* Improve touch targets */
-  button,
-  a,
-  input,
-  textarea {
-    min-height: 44px;
-    min-width: 44px;
-  }
-
-  /* Better text readability on mobile */
-  body {
-    line-height: 1.6;
-    -webkit-text-size-adjust: 100%;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    /* Enhanced mobile scrolling */
-    overflow-y: auto;
-    overflow-x: hidden;
-    scroll-behavior: smooth !important;
-    -webkit-overflow-scrolling: touch !important;
-    /* Momentum scrolling for iOS Safari */
-    -webkit-scroll-behavior: smooth;
-    /* Reduce scroll lag and improve responsiveness */
-    will-change: scroll-position;
-  }
-
-  /* Prevent horizontal scroll */
-  html,
-  body {
-    overflow-x: hidden;
-    width: 100%;
-    /* Enhanced smooth scrolling properties */
-    scroll-behavior: smooth !important;
-    -webkit-overflow-scrolling: touch !important;
-    overscroll-behavior-y: contain;
-    overscroll-behavior-x: none;
-  }
-
-  /* Enable momentum scrolling on main element */
-  main {
-    overflow-y: auto;
-    overflow-x: hidden;
-    -webkit-overflow-scrolling: touch;
-    scroll-behavior: smooth;
-    /* Better scroll performance */
-    transform: translateZ(0);
-    will-change: scroll-position;
-  }
-
-  /* Better spacing for mobile cards */
-  .card-mobile {
-    padding: 1rem;
-    margin-bottom: 1rem;
-  }
-
-  /* Mobile-friendly animations */
-  .framer-motion-mobile {
-    transform: none !important;
-  }
-
-  /* Touch-friendly hover states */
-  .hover-mobile:active {
-    transform: scale(0.98);
-    transition: transform 0.1s ease;
-  }
-
-  /* Prevent scroll momentum issues on iOS */
-  .scroll-container {
-    -webkit-overflow-scrolling: touch;
-    transform: translateZ(0);
-    scroll-behavior: smooth;
-    overscroll-behavior: contain;
-  }
-
-  /* Smooth page transitions */
-  .page-transition {
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  /* Improved touch responses */
-  .mobile-nav-button {
-    -webkit-tap-highlight-color: transparent;
-    touch-action: manipulation;
-  }
-
-  /* Ensure smooth animations and scrolling on mobile */
-  * {
-    -webkit-transform: translateZ(0);
-    transform: translateZ(0);
-    -webkit-backface-visibility: hidden;
-    backface-visibility: hidden;
-    /* Better scroll performance */
-    scroll-behavior: inherit;
-  }
-
-  /* Specific mobile viewport fixes */
-  html {
-    /* Fix for iOS Safari viewport issues */
-    -webkit-text-size-adjust: 100%;
-    /* Improve scrolling momentum */
-    scroll-behavior: smooth !important;
-    -webkit-overflow-scrolling: touch !important;
-  }
-
-  /* Home page specific mobile optimizations */
-  .home-page-mobile {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
-    scroll-behavior: smooth;
-  }
-
-  /* Additional mobile scroll fixes */
-  .mobile-scroll-fix {
-    position: relative;
-    overflow-y: auto;
-    overflow-x: hidden;
-    -webkit-overflow-scrolling: touch;
-    scroll-behavior: smooth;
-    /* Prevent scroll lag */
-    transform: translate3d(0, 0, 0);
-    -webkit-transform: translate3d(0, 0, 0);
-  }
-
-  /* Ensure buttons are touchable and visible */
-  button {
-    min-height: 44px;
-    /* iOS touch target minimum */
-    min-width: 44px;
-  }
-
-  /* Improve button visibility */
-  .download-btn {
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  }
-
-  /* Prevent layout shifts on mobile */
-  .hero-container {
-    touch-action: manipulation;
-  }
-
-  /* Improve image display on mobile */
-  .hero-image {
-    max-height: 300px;
-    object-fit: contain;
-  }
-}
-
-/* Enhanced Mobile Dock Styles */
-@media (max-width: 640px) {
-
-  /* Ensure dock icons are properly sized and spaced on mobile */
-  .dock-mobile {
-    gap: 0.375rem;
-    /* 6px */
-    padding: 0.75rem;
-    /* 12px */
-  }
-
-  .dock-item-mobile {
-    min-width: 48px;
-    min-height: 48px;
-    touch-action: manipulation;
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  /* Improve dock label visibility on mobile */
-  .dock-label-mobile {
-    font-size: 0.75rem;
-    padding: 0.25rem 0.5rem;
-    white-space: nowrap;
-    max-width: 80px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  /* Mobile dock animations should be faster */
-  .dock-mobile * {
-    transition-duration: 0.2s !important;
-  }
-
-  /* Prevent dock from being too wide on small screens */
-  .dock-container-mobile {
-    max-width: calc(100vw - 1rem);
-    overflow-x: auto;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-  }
-
-  .dock-container-mobile::-webkit-scrollbar {
-    display: none;
-  }
-}
-
-/* High-DPI displays optimization */
-@media (-webkit-min-device-pixel-ratio: 2),
-(min-resolution: 2dppx) {
+/* High-DPI images */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 2dppx) {
   .crisp-edges {
     image-rendering: -webkit-optimize-contrast;
     image-rendering: crisp-edges;
   }
 }
 
-/* Dark mode mobile optimizations */
-@media (max-width: 640px) and (prefers-color-scheme: dark) {
+/* ---------- Phones (matches Tailwind max-sm: < 640px) ---------- */
+@media (max-width: 639px) {
   body {
-    background: linear-gradient(135deg,
-        #0f172a 0%,
-        #1e293b 20%,
-        #334155 40%,
-        #1e293b 60%,
-        #0f172a 80%,
-        #020617 100%);
-  }
-}
-
-/* Enhanced mobile button styling */
-@media (max-width: 640px) {
-
-  /* Ensure the download button is always visible and accessible */
-  .download-btn {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(8px);
-    position: relative;
-    z-index: 10;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
-  .download-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
-  }
-
-  /* Ensure hero text and buttons don't get cut off */
   .hero-content {
     padding-bottom: 1rem;
-    min-height: fit-content;
   }
 
-  /* Improve spacing for mobile layout */
   .mobile-hero-spacing {
     gap: 1.5rem;
     padding: 0.5rem;
+  }
+
+  .hero-image {
+    max-height: 300px;
+    object-fit: contain;
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-text-slide {
+    animation: none;
   }
 }

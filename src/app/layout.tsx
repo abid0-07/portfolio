@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
 
 import "./globals.css";
-import { cn } from "@/lib/utils";
 import Navbar from "@/components/Navbar";
+import MobileNav from "@/components/MobileNav";
 import { portfolioConfig } from "@/config/portfolio.config";
 
 const inter = Inter({
@@ -58,18 +58,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <link rel="icon" href="/favicon.ico" />
-
       <body className={`${inter.variable} ${outfit.variable}`}>
-        <main
-          className={cn(
-            "flex relative break-words min-h-screen items-start justify-between pt-14 pb-4 px-40 max-md:p-4 bg-transparent max-sm:pt-24 max-sm:pb-4 max-sm:px-4 max-sm:items-start",
-          )}
-        >
-          {/* NAVBAR ->  */}
+        <main className="relative flex min-h-screen items-start justify-between break-words bg-transparent px-40 pb-4 pt-14 max-md:p-4 max-sm:px-4 max-sm:pb-28 max-sm:pt-6">
+          {/* Desktop dock (hidden below 640px) */}
           <Navbar />
           {children}
         </main>
+        {/* Phone bottom bar + menu sheet (hidden from 640px up) */}
+        <MobileNav />
       </body>
     </html>
   );

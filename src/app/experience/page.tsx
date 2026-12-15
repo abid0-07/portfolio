@@ -18,14 +18,14 @@ const experiencePage = () => {
       <div className="w-full h-fit flex flex-col">
         {portfolioConfig.experience.map((exp, index) => (
           <div
-            className="w-full h-fit flex max-sm:flex-col max-sm:gap-2"
+            className="w-full h-fit flex max-md:flex-col max-md:gap-2"
             key={index}
           >
             <FramerWrapper
               y={0}
               x={-100}
               delay={0.35 + index * 0.1}
-              className="w-1/4 max-sm:w-full font-outfit flex items-center justify-evenly max-sm:justify-start text-lg max-sm:text-base font-semibold"
+              className="w-1/4 max-md:w-full font-outfit flex items-center justify-evenly max-md:justify-start text-lg max-sm:text-base font-semibold"
             >
               {exp.period}
             </FramerWrapper>
@@ -33,18 +33,16 @@ const experiencePage = () => {
               y={0}
               x={100}
               delay={0.35 + index * 0.1}
-              className="relative w-3/4 max-sm:w-full border-l-4 max-sm:border-l-2 border-l-[#3c3c3c] p-4 max-sm:p-3 gap-3 education_point"
+              className="relative w-3/4 max-md:w-full border-l-4 max-sm:border-l-2 border-l-[#3c3c3c] p-4 max-sm:p-3 gap-3 education_point"
             >
               <div className="text-2xl font-outfit max-sm:text-xl font-bold">
                 {exp.position}, <br /> {exp.company}
               </div>
-              <p className="font-inter text-base w-full text-primary max-sm:text-sm max-sm:leading-5">
-                <ul className="list-disc pl-5 flex flex-col gap-1 font-inter text-base text-primary max-sm:text-sm">
+              <ul className="mt-2 list-disc pl-5 flex flex-col gap-1 font-inter text-base text-primary max-sm:text-sm">
                   {exp.highlights.map((h, i) => (
                     <li key={i}>{h}</li>
                   ))}
-                </ul>
-              </p>
+              </ul>
             </FramerWrapper>
           </div>
         ))}

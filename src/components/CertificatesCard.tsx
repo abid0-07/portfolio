@@ -51,10 +51,12 @@ const CertificatesCard: React.FC<CertificatesCardProps> = ({ certificate }) => {
             <Building className="h-3 w-3 max-sm:h-2 max-sm:w-2" />
             <span className="max-sm:text-xs">{certificate.issuer}</span>
           </div>
-          <div className="flex items-center gap-1">
-            <Calendar className="h-3 w-3 max-sm:h-2 max-sm:w-2" />
-            <span className="max-sm:text-xs">{certificate.issueDate}</span>
-          </div>
+          {certificate.issueDate && (
+            <div className="flex items-center gap-1">
+              <Calendar className="h-3 w-3 max-sm:h-2 max-sm:w-2" />
+              <span className="max-sm:text-xs">{certificate.issueDate}</span>
+            </div>
+          )}
         </div>
       </CardHeader>
 

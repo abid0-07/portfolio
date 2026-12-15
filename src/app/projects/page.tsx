@@ -15,18 +15,17 @@ const projectsPage = () => {
       </Badge>
       <div className="flex flex-col gap-3">
         <Heading>My Projects</Heading>
-        <FramerWrapper y={0} x={200}>
+        <FramerWrapper y={0} x={24}>
           <p className=" font-inter text-lg w-full text-primary max-sm:text-base">
-            I love to Build Cool Projects. Here, you&#x27;ll find a curated
-            collection of my creative endeavors and technical projects. Each
-            piece represents a journey of innovation, problem-solving, and
-            continuous learning. Feel free to explore this showcase of my
-            passion and expertise in action.
+            Hands-on security labs where I build, attack and defend realistic
+            environments: writing detection rules, emulating adversaries,
+            investigating incidents and assessing vulnerabilities. Earlier
+            software and data projects follow.
           </p>
         </FramerWrapper>
       </div>
 
-      <div className=" w-full flex flex-row flex-wrap gap-3 max-lg:flex-col max-sm:gap-4">
+      <div className="grid w-full grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
         {portfolioConfig.projects.map((val, indx) => {
           return <ProjectCards key={indx} value={val} num={indx} />;
         })}

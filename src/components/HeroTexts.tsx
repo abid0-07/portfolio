@@ -13,10 +13,9 @@ const HeroTexts = () => {
       <h3 className="font-inter text-2xl max-sm:text-xl max-sm:text-center text-gray-600 dark:text-gray-300">
         My Name is
       </h3>
-      <h1 className="font-outfit text-8xl name_underline text-primary max-sm:text-5xl max-sm:text-center font-bold max-sm:leading-tight">
-        {firstName} {middleName} <br className="max-sm:hidden" />
-        {/* <span className="max-sm:block">{lastName}</span> */}
-        <span className="max-sm:hidden"> {lastName} .</span>
+      <h1 className="font-outfit name_underline max-lg:after:mx-auto text-5xl font-bold leading-tight text-primary max-lg:text-center sm:text-6xl lg:text-7xl xl:text-8xl">
+        {firstName} {middleName} <br className="hidden lg:block" />
+        {lastName}
       </h1>
       <TextRotator />
     </>

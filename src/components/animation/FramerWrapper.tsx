@@ -21,6 +21,8 @@ function FramerWrapper({
   scale = 0,
   className,
 }: FramerMotionProps) {
+  // Cap horizontal travel so slide-ins never widen the page on phones.
+  x = Math.max(-24, Math.min(24, x));
   return (
     <AnimatePresence>
       <motion.div
